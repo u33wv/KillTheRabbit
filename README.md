@@ -1,4 +1,4 @@
-# KillTheRabbit
+# KillTheRabbit v1
 
 Minimal Node.js/Express smoke-test API.
 
